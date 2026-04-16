@@ -23,6 +23,8 @@ from notes import views
 urlpatterns = [
     path('admin/', admin.site.urls),
     path("notes/", include("notes.urls")),
+    path("contact/", views.contact_page, name="contact_page"),
+    path("contact/success/", views.contact_success, name="contact_success"),
     path('', views.home, name='home'),
 path("accounts/", include("accounts.urls")),
 
